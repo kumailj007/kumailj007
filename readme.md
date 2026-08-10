@@ -1,6 +1,6 @@
 ### Hi, I'm Kumail 👋
 
-I'm a Computer Science graduate , working across cloud, DevOps, and AI on Azure. I like Azure architecture, Python backends, CI/CD pipelines, and the DevOps glue that holds them together. Clean code, real tests, no magic.
+IT Consultant in the making — Azure DevOps (Expert) · AI & Cloud Certified | I build CI/CD pipelines, IaC, and Python backends | BSc Computer Science
 
 #### 📫 Get in touch
 - 📧 kumailj007@gmail.com
